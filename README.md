@@ -13,5 +13,5 @@ A repository of scripts for mpv
 
 > Increases playback speed to 2x temporarily when holding down `<SPACE>`
 
-* Holding <SPACE> increases playback speed to 2x, letting go sets playback speed back to normal.
-* If <SPACE> is pressed and released quickly, it will pause playback instead.
+* Holding `<SPACE>` increases playback speed to 2x, letting go sets playback speed back to normal.
+* If `<SPACE>` is pressed and released quickly, it will pause playback instead.
